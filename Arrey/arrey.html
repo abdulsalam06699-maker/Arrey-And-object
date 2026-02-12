@@ -1,0 +1,95 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <script>
+    // --- JavaScript Assignment Solutions ---
+
+// 1. Create an array containing five country names and display all values.
+let countries = ["Pakistan", "Turkey", "Japan", "Canada", "Germany"];
+document.write("Q1: Countries: " + countries + "<br><br>");
+
+// 2. Create an array of four numbers and display the first and last element.
+let nums = [10, 20, 30, 40];
+document.write("Q2: First:  " + nums[0] + ", < Last:  " + nums[nums.length - 1] + "<br><br>");
+
+// 3. Create an array with three fruit names. Add one more and display updated array.
+let fruits = ["Apple", "Banana", "Orange"];
+fruits.push("Mango");
+document.write("Q3: Updated Fruits:" + fruits + "<br><br>");
+
+// 4. Create an array of four student names. Remove one and display updated array.
+let studentNames = ["Ahmed", "Bilal", "Zain", "Hamza"];
+studentNames.pop();
+document.write("Q4: Updated Students:  " + studentNames + "<br><br>");
+
+// 5. Create an array of three cities. Insert a new city at the beginning.
+let cities = ["Karachi", "Lahore", "Islamabad"];
+cities.unshift("Quetta");
+document.write("Q5: Updated Cities:   " + cities + "<br><br>");
+
+// 6. Create an array of five numbers. Display only numbers greater than 50.
+let scores = [25, 60, 45, 80, 55];
+document.write("Q6: Numbers > 50:  ");
+for (let i = 0; i < scores.length; i++) {
+    if (scores[i] > 50) {
+        document.write(scores[i] + " ");
+    }
+}
+document.write("<br><br>");
+
+// 7. Increase each number in an array by 10 and store in a new array.
+let originalArr = [5, 15, 25];
+let increasedArr = [];
+for (let i = 0; i < originalArr.length; i++) {
+    increasedArr.push(originalArr[i] + 10);
+}
+document.write("Q7: Increased Array:  " + increasedArr + "<br><br>");
+
+// 8. Combine two separate arrays of names.
+let group1 = ["Ali", "Sara"];
+let group2 = ["Zahid", "Hira"];
+let combined = group1.concat(group2);
+document.write("Q8: Combined Names:" + combined + "<br><br>");
+
+// 9. Check whether a specific product exists in an array.
+let products = ["Laptop", "Mouse", "Keyboard", "Monitor", "CPU"];
+let checkProduct = products.includes("Mouse");
+document.write("Q9: Does 'Mouse' exist?:  " + checkProduct + "<br><br>");
+
+// 10. Store the first two values of an array into separate variables.
+let values = ["First Value", "Second Value", "Third Value"];
+let first = values[0];
+let second = values[1];
+document.write("Q10: Var1:  " + first + ",  Var2:  " + second + "<br><br>");
+
+// 11. Create a student object and display name property.
+let studentObj = { name: "Yasir", age: 25, course: "Web Dev" };
+document.write("Q11: Student Name: " + studentObj.name + "<br><br>");
+
+// 12. Display student age using a different property access method.
+document.write("Q12: Student Age (Bracket Notation): " + studentObj["age"] + "<br><br>");
+
+// 13. Create a book object and update its price.
+let book = { title: "JS Basics", author: "John Doe", price: 500 };
+book.price = 750;
+document.write("Q13: Updated Book Price: " + book.price + "<br><br>");
+
+// 14. Create an employee object and add a department property.
+let employee = { id: 101, name: "Aslam" };
+employee.department = "IT";
+document.write("Q14: Employee Details: ID: " + employee.id + ", Name: " + employee.name + ", Dept: " + employee.department + "<br><br>");
+
+// 15. Create an object with 3 properties and remove one.
+let data = { item: "Phone", brand: "Samsung", color: "Black" };
+delete data.color
+document.write(JSON.stringify)
+</script> 
+
+</body>
+
+ </html>
